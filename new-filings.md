@@ -1,102 +1,102 @@
 | Company | Case Number | Date Filed | Status | No Employees | Location | Region Assigned |
 | --- | --- | --- | --- | --- | --- | --- |
+| Beyond Finance | [14-CA-401887](/case/14-CA-401887) | 12/22/2026 | Open | 200 | Auxvasse, MO | Region 14, Saint Louis, Missouri |
+| National Association of Letter Carriers | [04-CB-401886](/case/04-CB-401886) | 12/22/2026 | Open | 0 | Cinnaminson, NJ | Region 04, Philadelphia, Pennsylvania |
+| Maersk Logistics and Services USA Inc | [04-CA-401893](/case/04-CA-401893) | 12/22/2026 | Open | 40 | Folcroft, PA | Region 04, Philadelphia, Pennsylvania |
+| Maher Services | [01-CA-401904](/case/01-CA-401904) | 12/22/2026 | Open | 20 | North Reading, MA | Region 01, Boston, Massachusetts |
+| Mastercorp | [10-CA-401901](/case/10-CA-401901) | 12/22/2026 | Open | 5000 | Gatlinburg, TN | Region 10, Atlanta, Georgia |
+| EMD Electronics | [04-RC-401859](/case/04-RC-401859) | 12/22/2026 | Open | 120 | Tamaqua, PA | Region 04, Philadelphia, Pennsylvania |
+| Integra Health Care Equipment, Inc. | [13-CA-401908](/case/13-CA-401908) | 12/22/2026 | Open | 35 | Elmhurst, IL | Region 13, Chicago, Illinois |
+| International Brotherhood of Teamsters Local 385 (United Parcel Service) | [12-CB-401917](/case/12-CB-401917) | 12/22/2026 | Open | 300 | Orlando, FL | Region 12, Tampa, Florida |
+| Harbor Oaks Hospital | [07-CA-401924](/case/07-CA-401924) | 12/22/2026 | Open | 300 | New Baltimore, MI | Region 07, Detroit, Michigan |
+| Metro by T-Mobile and KJAG Buy & Trade LLC, as joint employers and/or a single employer | [04-CA-401878](/case/04-CA-401878) | 12/22/2026 | Open | 10 | Harrisburg, PA | Region 04, Philadelphia, Pennsylvania |
+| Kett Engineering Corporation | [07-CA-401950](/case/07-CA-401950) | 12/22/2026 | Open | 100 | Burton, MI | Region 07, Detroit, Michigan |
+| UNITED STATES POSTAL SERVICE  (USPS) | [12-CA-401947](/case/12-CA-401947) | 12/22/2026 | Open | 20 | Fort Myers, FL | Region 12, Tampa, Florida |
+| Linaweaver Construction, LLC | [14-CA-401948](/case/14-CA-401948) | 12/22/2026 | Open | 25 | Lansing, KS | Region 14, Saint Louis, Missouri |
+| Chevron Products Company | [32-CA-401936](/case/32-CA-401936) | 12/22/2026 | Open | 50 | Richmond, CA | Region 32, Oakland, California |
+| American Postal Workers Union(United States Postal Service) | [10-CB-401899](/case/10-CB-401899) | 12/22/2026 | Open | 50 | Gastonia, NC | Region 10, Atlanta, Georgia |
+| Saint Francis Hospital / Trinity Health of New England | [01-RC-401918](/case/01-RC-401918) | 12/22/2026 | Open | 950 | Hartford, CT | Region 01, Boston, Massachusetts |
+| National DCP, LLC | [13-RC-401937](/case/13-RC-401937) | 12/22/2026 | Open | 40 | Lockport, IL | Region 13, Chicago, Illinois |
+| PSD United 9624 (PA School for the Deaf) | [04-CB-401932](/case/04-CB-401932) | 12/22/2026 | Open | 88 | Philadelphia, PA | Region 04, Philadelphia, Pennsylvania |
+| United States Postal Service | [14-CA-401942](/case/14-CA-401942) | 12/22/2026 | Open | 600 | Omaha, NE | Region 14, Saint Louis, Missouri |
+| Hospital La Conception | [12-CA-401931](/case/12-CA-401931) | 12/22/2026 | Open | 300 | San German, PR | Region 12, Tampa, Florida |
+| Auxilio Services | [07-CA-401951](/case/07-CA-401951) | 12/22/2026 | Open | 40 | Madison Heights, MI | Region 07, Detroit, Michigan |
+| Way & Sons Construction, Inc. d/b/a Linaweaver Construction, LLC | [14-CA-401946](/case/14-CA-401946) | 12/22/2026 | Open | 25 | Lansing, KS | Region 14, Saint Louis, Missouri |
+| National Association of Letter Carriers (United States Postal Service) | [10-CB-401913](/case/10-CB-401913) | 12/22/2026 | Open | 1 | Warner Robins, GA | Region 10, Atlanta, Georgia |
+| BeneSys Inc. | [21-RC-401952](/case/21-RC-401952) | 12/22/2026 | Open | 6 | San Diego, CA | Region 21, Los Angeles, California |
+| United States Postal Service | [14-CA-401960](/case/14-CA-401960) | 12/22/2026 | Open | 400 | Kansas City, KS | Region 14, Saint Louis, Missouri |
+| Plasticade Cortina | [13-CA-401959](/case/13-CA-401959) | 12/22/2026 | Open | 50 | Aurora, IL | Region 13, Chicago, Illinois |
+| Novolex | [19-CA-401962](/case/19-CA-401962) | 12/22/2026 | Open | 130 | Vancouver, WA | Region 19, Seattle, Washington |
+| Yakima Valley Farm Workers Clinic | [19-CA-401966](/case/19-CA-401966) | 12/22/2026 | Open | 15 | Yakima, WA | Region 19, Seattle, Washington |
+| RUFF, INC. / Paws Up Montana | [19-CA-401967](/case/19-CA-401967) | 12/22/2026 | Open | 30 | Bonner, MT | Region 19, Seattle, Washington |
 | Rosemont Care and Rehabilitation Center | [04-CA-401749](/case/04-CA-401749) | 12/21/2026 | Open | 52 | Bryn Mawr, PA | Region 04, Philadelphia, Pennsylvania |
+| Local 4911, International Union, United Automobile, Aerospace and Agricultural Implement Workers of America (UAW), AFL-CIO (Edward W. Sparrow Hospital Association) | [07-CB-401777](/case/07-CB-401777) | 12/21/2026 | Open | 1 | Lansing, MI | Region 07, Detroit, Michigan |
+| Edward W. Sparrow Hospital Association d/b/a University of Michigan Health-Sparrow Lansing | [07-CA-401789](/case/07-CA-401789) | 12/21/2026 | Open | 5000 | Lansing, MI | Region 07, Detroit, Michigan |
+| Horseshoe Indianapolis | [25-CA-401817](/case/25-CA-401817) | 12/21/2026 | Open | 220 | Shelbyville, IN | Region 25, Indianapolis, Indiana |
 | United States Postal Service | [05-CA-401756](/case/05-CA-401756) | 12/21/2026 | Open | 1500 | Baltimore, MD | Region 05, Baltimore, Maryland |
+| Costco | [07-CA-401867](/case/07-CA-401867) | 12/21/2026 | Open | 250 | East Lansing, MI | Region 07, Detroit, Michigan |
+| 3M Ocello | [03-CA-401866](/case/03-CA-401866) | 12/21/2026 | Open | 270 | Tonawanda, NY | Region 03, Buffalo, New York |
+| Daniels Health | [13-CA-401873](/case/13-CA-401873) | 12/21/2026 | Open | 100 | Chicago, IL | Region 13, Chicago, Illinois |
+| Roger Williams Medical Center | [01-CA-401870](/case/01-CA-401870) | 12/21/2026 | Open | 811 | Providence, RI | Region 01, Boston, Massachusetts |
+| Smith's Waterproofing | [07-CA-401865](/case/07-CA-401865) | 12/21/2026 | Open | 1 | Almont, MI | Region 07, Detroit, Michigan |
+| BSH Home Appliances Corporation | [12-CA-401869](/case/12-CA-401869) | 12/21/2026 | Open | 7 | Miami, FL | Region 12, Tampa, Florida |
+| UPS | [03-CA-401842](/case/03-CA-401842) | 12/21/2026 | Open | 300 | East Syracuse, NY | Region 03, Buffalo, New York |
+| 2020 Companies | [06-CA-401868](/case/06-CA-401868) | 12/21/2026 | Open | 1 | Johnstown, PA | Region 06, Pittsburgh, Pennsylvania |
+| Trane Technologies | [07-CA-401880](/case/07-CA-401880) | 12/21/2026 | Open | 400 | Kentwood, MI | Region 07, Detroit, Michigan |
+| Care Ambulance San Diego | [21-RC-401849](/case/21-RC-401849) | 12/21/2026 | Open | 126 | San Diego, CA | Region 21, Los Angeles, California |
+| American Postal Workers Union Rocky Mount Local 591 (United States Postal Service) | [10-CB-401875](/case/10-CB-401875) | 12/21/2026 | Open | 90 | Rocky Mount, NC | Region 10, Atlanta, Georgia |
+| Four Seasons Produce | [04-CA-401891](/case/04-CA-401891) | 12/21/2026 | Open | 250 | Ephrata, PA | Region 04, Philadelphia, Pennsylvania |
+| Ferrero USA | [13-CA-401841](/case/13-CA-401841) | 12/21/2026 | Open | 375 | Franklin Park, IL | Region 13, Chicago, Illinois |
+| Kidwell, Inc. | [14-CA-401885](/case/14-CA-401885) | 12/21/2026 | Open | 500 | Lincoln, NE | Region 14, Saint Louis, Missouri |
+| Detroit Medical Center d/b/a Detroit Receiving Hospital | [07-CA-401877](/case/07-CA-401877) | 12/21/2026 | Open | 500 | Detroit, MI | Region 07, Detroit, Michigan |
+| United Parcel Service | [01-CA-401892](/case/01-CA-401892) | 12/21/2026 | Open | 580 | Bridgeport, CT | Region 01, Boston, Massachusetts |
+| CalPortland Company | [19-CA-401840](/case/19-CA-401840) | 12/21/2026 | Open | 18 | Seattle, WA | Region 19, Seattle, Washington |
+| VHS Children's Hospital of Michigan, Inc. | [07-CA-401894](/case/07-CA-401894) | 12/21/2026 | Open | 925 | Detroit, MI | Region 07, Detroit, Michigan |
 | Teamsters Local 728 (United Parcel Service) | [10-CB-401767](/case/10-CB-401767) | 12/21/2026 | Open | 1 | Atlanta, GA | Region 10, Atlanta, Georgia |
 | Hartsfield Village/Powers Health/Community | [13-CA-401764](/case/13-CA-401764) | 12/21/2026 | Open | 465 | Munster, IN | Region 13, Chicago, Illinois |
 | FillTech USA, LLC | [10-CA-401771](/case/10-CA-401771) | 12/21/2026 | Open | 80 | Rockwell, NC | Region 10, Atlanta, Georgia |
-| United States Postal Service | [05-CA-401774](/case/05-CA-401774) | 12/21/2026 | Open | 1500 | Baltimore, MD | Region 05, Baltimore, Maryland |
-| Marz | [03-CA-401776](/case/03-CA-401776) | 12/21/2026 | Open | 10 | Batavia (Town), NY | Region 03, Buffalo, New York |
-| Local 4911, International Union, United Automobile, Aerospace and Agricultural Implement Workers of America (UAW), AFL-CIO (Edward W. Sparrow Hospital Association) | [07-CB-401777](/case/07-CB-401777) | 12/21/2026 | Open | 1 | Lansing, MI | Region 07, Detroit, Michigan |
-| Occupational Safety & Environmental Associates, Inc., d/b/a OSEA, Inc. | [03-CA-401772](/case/03-CA-401772) | 12/21/2026 | Open | 6 | Barker, NY | Region 03, Buffalo, New York |
-| National Association of Letter Carriers (United States Postal Service) | [13-CB-401818](/case/13-CB-401818) | 12/21/2026 | Open | 100 | Chicago, IL | Region 13, Chicago, Illinois |
-| United States Postal Service | [05-CA-401830](/case/05-CA-401830) | 12/21/2026 | Open | 1500 | Baltimore, MD | Region 05, Baltimore, Maryland |
-| United States Postal Service | [05-CA-401825](/case/05-CA-401825) | 12/21/2026 | Open | 1500 | Baltimore, MD | Region 05, Baltimore, Maryland |
-| Old Navy, LLC | [14-CA-401828](/case/14-CA-401828) | 12/21/2026 | Open | 23 | Jefferson City, MO | Region 14, Saint Louis, Missouri |
-| Integra Healthcare Equipment, LLC | [13-CA-401796](/case/13-CA-401796) | 12/21/2026 | Open | 100 | Elmhurst, IL | Region 13, Chicago, Illinois |
-| Nippon Sanso Matheson | [07-CA-401800](/case/07-CA-401800) | 12/21/2026 | Open | 7 | Wixom, MI | Region 07, Detroit, Michigan |
-| Edward W. Sparrow Hospital Association d/b/a University of Michigan Health-Sparrow Lansing | [07-CA-401789](/case/07-CA-401789) | 12/21/2026 | Open | 5000 | Lansing, MI | Region 07, Detroit, Michigan |
-| TD Bank NA | [04-CA-401809](/case/04-CA-401809) | 12/21/2026 | Open | 8 | King of Prussia, PA | Region 04, Philadelphia, Pennsylvania |
-| United States Postal Service | [05-CA-401822](/case/05-CA-401822) | 12/21/2026 | Open | 1500 | Baltimore, MD | Region 05, Baltimore, Maryland |
-| National Association of Letter Carriers (United States Postal Service) | [13-CB-401819](/case/13-CB-401819) | 12/21/2026 | Open | 50 | Riverdale, IL | Region 13, Chicago, Illinois |
-| Hubbell | [14-CA-401790](/case/14-CA-401790) | 12/21/2026 | Open | 500 | Centralia, MO | Region 14, Saint Louis, Missouri |
-| AMZ Alabama Inc. | [10-CA-401802](/case/10-CA-401802) | 12/21/2026 | Open | 50 | Anniston, AL | Region 10, Atlanta, Georgia |
-| General Motors | [14-CA-401786](/case/14-CA-401786) | 12/21/2026 | Open | 3500 | Wentzville, MO | Region 14, Saint Louis, Missouri |
-| Enprotech Industrial Technologies, LLC | [08-CA-401780](/case/08-CA-401780) | 12/21/2026 | Open | 894 | Cleveland, OH | Region 08, Cleveland, Ohio |
-| Horseshoe Indianapolis | [25-CA-401817](/case/25-CA-401817) | 12/21/2026 | Open | 220 | Shelbyville, IN | Region 25, Indianapolis, Indiana |
-| Auto Club Group - AAA | [10-CA-401788](/case/10-CA-401788) | 12/21/2026 | Open | 5 | Southern Pines, NC | Region 10, Atlanta, Georgia |
-| Revenue Managements Solutions LLC | [14-CA-401783](/case/14-CA-401783) | 12/21/2026 | Open | 200 | Oklahoma City, OK | Region 14, Saint Louis, Missouri |
-| UNITE HERE! Local 23 (Horseshoe Indianapolis) | [25-CB-401838](/case/25-CB-401838) | 12/21/2026 | Open | 50 | Shelbyville, IN | Region 25, Indianapolis, Indiana |
-| Wendys | [14-CA-401833](/case/14-CA-401833) | 12/21/2026 | Open | 20 | Neosho, MO | Region 14, Saint Louis, Missouri |
-| CalPortland Company | [19-CA-401840](/case/19-CA-401840) | 12/21/2026 | Open | 18 | Seattle, WA | Region 19, Seattle, Washington |
-| Ferrero USA | [13-CA-401841](/case/13-CA-401841) | 12/21/2026 | Open | 375 | Franklin Park, IL | Region 13, Chicago, Illinois |
-| UPS | [03-CA-401842](/case/03-CA-401842) | 12/21/2026 | Open | 300 | East Syracuse, NY | Region 03, Buffalo, New York |
-| APWU (United States Postal Service) | [14-CB-401763](/case/14-CB-401763) | 12/21/2026 | Open | 100 | Kansas City, MO | Region 14, Saint Louis, Missouri |
-| United States Postal Service | [27-CA-401844](/case/27-CA-401844) | 12/21/2026 | Open | 15 | Jackson, WY | Region 27, Denver, Colorado |
-| United States Postal Service | [05-CA-401760](/case/05-CA-401760) | 12/21/2026 | Open | 1500 | Baltimore, MD | Region 05, Baltimore, Maryland |
-| Volvo Group, North America, LLC | [13-RC-401832](/case/13-RC-401832) | 12/21/2026 | Open | 4 | Joliet, IL | Region 13, Chicago, Illinois |
-| United States Postal Service | [05-CA-401768](/case/05-CA-401768) | 12/21/2026 | Open | 1500 | Baltimore, MD | Region 05, Baltimore, Maryland |
-| United States Postal Service | [05-CA-401851](/case/05-CA-401851) | 12/21/2026 | Open | 1500 | Baltimore, MD | Region 05, Baltimore, Maryland |
-| JSW Steel USA Ohio, Inc. | [08-CA-401843](/case/08-CA-401843) | 12/21/2026 | Open | 200 | Mingo Junction, OH | Region 08, Cleveland, Ohio |
-| Care Ambulance San Diego | [21-RC-401849](/case/21-RC-401849) | 12/21/2026 | Open | 126 | San Diego, CA | Region 21, Los Angeles, California |
 | National Association of Letter Carriers, Branch 47 (United States Postal Service) | [27-CB-401850](/case/27-CB-401850) | 12/21/2026 | Open | 10 | Golden, CO | Region 27, Denver, Colorado |
 | Hilton Hawaiian Village | [20-CA-401827](/case/20-CA-401827) | 12/21/2026 | Open | 1800 | Honolulu, HI | Region 20, San Francisco, California |
 | Grayson Pontiac, Inc. (Grayson BMW) | [10-CA-401797](/case/10-CA-401797) | 12/21/2026 | Open | 40 | Knoxville, TN | Region 10, Atlanta, Georgia |
-| Teamsters Local 728 | [10-CB-401853](/case/10-CB-401853) | 12/21/2026 | Open | 200 | Macon, GA | Region 10, Atlanta, Georgia |
-| A Caring Dental Group | [08-CA-401651](/case/08-CA-401651) | 12/18/2026 | Open | 15 | Cleveland, OH | Region 08, Cleveland, Ohio |
-| First Student Inc | [10-CA-401683](/case/10-CA-401683) | 12/18/2026 | Open | 500 | Charleston, SC | Region 10, Atlanta, Georgia |
-| One Corps Security Solutions | [12-CA-401685](/case/12-CA-401685) | 12/18/2026 | Open | 10 | Carolina, PR | Region 12, Tampa, Florida |
-| Teamsters Local 877 | [22-CB-401694](/case/22-CB-401694) | 12/18/2026 | Open | 11 | Linden, NJ | Region 22, Newark, New Jersey |
-| Cassidy's Plumbing, Heating & Air Conditioning Inc. | [19-CA-401700](/case/19-CA-401700) | 12/18/2026 | Open | 11 | Anchorage, AK | Region 19, Seattle, Washington |
-| Charleston Rehab and Nursing | [14-CA-401682](/case/14-CA-401682) | 12/18/2026 | Open | 100 | Charleston, IL | Region 14, Saint Louis, Missouri |
-| Penske Chevrolet of Cerritos | [21-CA-401704](/case/21-CA-401704) | 12/18/2026 | Open | 60 | Cerritos, CA | Region 21, Los Angeles, California |
-| MultiCare Tacoma General Hospital | [19-CA-401713](/case/19-CA-401713) | 12/18/2026 | Open | 1129 | Tacoma, WA | Region 19, Seattle, Washington |
-| Rising Sun Presents | [04-RC-401638](/case/04-RC-401638) | 12/18/2026 | Open | 19 | Ardmore, PA | Region 04, Philadelphia, Pennsylvania |
-| First Student Dearborn | [07-CA-401703](/case/07-CA-401703) | 12/18/2026 | Open | 70 | Detroit, MI | Region 07, Detroit, Michigan |
-| Building Skills Partnership | [21-CA-401727](/case/21-CA-401727) | 12/18/2026 | Open | 50 | San Diego, CA | Region 21, Los Angeles, California |
-| United Auto Workers Local 2250 (General Motors) | [14-CB-401675](/case/14-CB-401675) | 12/18/2026 | Open | 500 | Wentzville, MO | Region 14, Saint Louis, Missouri |
-| Legends Global | [15-CA-401733](/case/15-CA-401733) | 12/18/2026 | Open | 200 | New Orleans, LA | Region 15, New Orleans, Louisiana |
-| Hospital Central Services Association | [19-CA-401735](/case/19-CA-401735) | 12/18/2026 | Open | 24 | Auburn, WA | Region 19, Seattle, Washington |
-| ABM Industries | [32-CA-401739](/case/32-CA-401739) | 12/18/2026 | Open | 50 | Santa Clara, CA | Region 32, Oakland, California |
-| Asplundh Tree Expert, LLC | [28-RC-401734](/case/28-RC-401734) | 12/18/2026 | Open | 34 | Peoria, AZ | Region 28, Phoenix, Arizona |
-| ABM Industries | [32-CA-401741](/case/32-CA-401741) | 12/18/2026 | Open | 50 | Santa Clara, CA | Region 32, Oakland, California |
-| Kaiser Permanente | [21-CA-401745](/case/21-CA-401745) | 12/18/2026 | Open | 200 | Santa Ana, CA | Region 21, Los Angeles, California |
-| Local 889, International Union, United Automobile, Aerospace and Agricultural Implement Workers of America (UAW), AFL-CIO (Delta Dental Plan of Michigan, Inc.) | [07-CB-401676](/case/07-CB-401676) | 12/18/2026 | Open | 1 | Oak Park, MI | Region 07, Detroit, Michigan |
-| California Nurses Association (Novato Community Hospital) | [20-CB-401742](/case/20-CB-401742) | 12/18/2026 | Open | 400 | Novato, CA | Region 20, San Francisco, California |
-| American Postal Workers Union, Local 1078 (United States Postal) | [10-CB-401723](/case/10-CB-401723) | 12/18/2026 | Open | 100 | Raleigh, NC | Region 10, Atlanta, Georgia |
-| Compass Youth Services, LLC, D/B/A Compass Behavioral Group | [05-CA-401748](/case/05-CA-401748) | 12/18/2026 | Open | 46 | Richmond, VA | Region 05, Baltimore, Maryland |
-| International Union, Security, Police, and Fire Professional of America (SPFPA) (Inter-Con Security System, Inc.) | [07-CB-401757](/case/07-CB-401757) | 12/18/2026 | Open | 1 | Burton, MI | Region 07, Detroit, Michigan |
-| Savannah River Nuclear Solutions LLC | [10-CA-401755](/case/10-CA-401755) | 12/18/2026 | Open | 49 | Aiken, SC | Region 10, Atlanta, Georgia |
-| National Association of Letter Carriers Branch 545 (United States Postal Service) | [10-CB-401762](/case/10-CB-401762) | 12/18/2026 | Open | 35 | Charlotte, NC | Region 10, Atlanta, Georgia |
-| BlackRoots Alliance | [13-CA-401761](/case/13-CA-401761) | 12/18/2026 | Open | 4 | Chicago, IL | Region 13, Chicago, Illinois |
-| UAW Local 974 (Caterpillar Inc.) | [25-CB-401766](/case/25-CB-401766) | 12/18/2026 | Open | 1 | East Peoria, IL | Region 25, Indianapolis, Indiana |
-| Inter-Con Security System, Inc. | [07-CA-401753](/case/07-CA-401753) | 12/18/2026 | Open | 15 | Burton, MI | Region 07, Detroit, Michigan |
-| Inter Con Security Systems Inc | [05-CA-401758](/case/05-CA-401758) | 12/18/2026 | Open | 200 | Richmond, VA | Region 05, Baltimore, Maryland |
-| NUNSO (Constellation) | [25-CB-401752](/case/25-CB-401752) | 12/18/2026 | Open | 1 | Braceville, IL | Region 25, Indianapolis, Indiana |
-| Salted Mill | [19-CA-401690](/case/19-CA-401690) | 12/18/2026 | Open | 20 | Walla Walla, WA | Region 19, Seattle, Washington |
-| Oberweis | [13-CA-401667](/case/13-CA-401667) | 12/18/2026 | Open | 16 | Lake Zurich, IL | Region 13, Chicago, Illinois |
-| Technical Balance | [25-CA-401773](/case/25-CA-401773) | 12/18/2026 | Open | 6 | Indianapolis, IN | Region 25, Indianapolis, Indiana |
-| United States Postal Service | [25-CA-401642](/case/25-CA-401642) | 12/18/2026 | Open | 200 | Bloomington, IN | Region 25, Indianapolis, Indiana |
-| Omaha Area Local #11, American Postal Workers Union, AFL-CIO (United States Postal Service) | [14-CB-401644](/case/14-CB-401644) | 12/18/2026 | Open | 50 | Papillion, NE | Region 14, Saint Louis, Missouri |
-| Caterpillar Inc | [25-CA-401670](/case/25-CA-401670) | 12/18/2026 | Open | 615 | East Peoria, IL | Region 25, Indianapolis, Indiana |
-| River Hills Community Health Center | [18-RC-401806](/case/18-RC-401806) | 12/18/2026 | Open | 7 | Ottumwa, IA | Region 18, Minneapolis, Minnesota |
-| United States Postal Service | [21-CA-401799](/case/21-CA-401799) | 12/18/2026 | Open | 75 | Westminster, CA | Region 21, Los Angeles, California |
-| United Federation of Special Police and Security Officers Inc. (Flushing Hospital Medical Center) | [29-CB-401787](/case/29-CB-401787) | 12/18/2026 | Open | 350 | Flushing, NY | Region 29, Brooklyn, New York |
-| SHELLY MATERIALS, INC. | [09-RM-401805](/case/09-RM-401805) | 12/18/2026 | Open | 49 | Columbus, OH | Region 09, Cincinnati, Ohio |
-| Casella Waste Management, Inc. | [01-RC-401717](/case/01-RC-401717) | 12/18/2026 | Open | 30 | Cheshire, MA | Region 01, Boston, Massachusetts |
-| Stabilit America d/b/a/Glasteel | [15-CA-401728](/case/15-CA-401728) | 12/18/2026 | Open | 50 | Moscow, TN | Region 15, New Orleans, Louisiana |
-| Starbucks Coffee Company | [12-RD-401769](/case/12-RD-401769) | 12/18/2026 | Open | 18 | Orlando, FL | Region 12, Tampa, Florida |
-| Starbucks Corporation | [19-RD-401795](/case/19-RD-401795) | 12/18/2026 | Open | 19 | Lincoln City, OR | Region 19, Seattle, Washington |
-| CTZN | [21-CA-401792](/case/21-CA-401792) | 12/18/2026 | Open | 40 | Solana Beach, CA | Region 21, Los Angeles, California |
-| Hackensack Meridian Health/ Southern Ocean Medical Center | [04-CA-401747](/case/04-CA-401747) | 12/18/2026 | Open | 350 | Manahawkin, NJ | Region 04, Philadelphia, Pennsylvania |
-| International Union of Operating Engineers Local 520 (Midwest Material Supply, LLC) | [14-CC-401655](/case/14-CC-401655) | 12/18/2026 | Open | 1 | Nashville, IL | Region 14, Saint Louis, Missouri |
-| Smart Chicken | [14-CA-401754](/case/14-CA-401754) | 12/18/2026 | Open | 500 | Tecumseh, NE | Region 14, Saint Louis, Missouri |
-| International Alliance of Theatrical and Stage Employees Local 99 | [27-CA-401793](/case/27-CA-401793) | 12/18/2026 | Open | 1 | Salt Lake City, UT | Region 27, Denver, Colorado |
-| United Nurses Association of California/ Union of Health Care Professionals.  UNAC/UHCP (Kaiser Permanente) | [21-CB-401808](/case/21-CB-401808) | 12/18/2026 | Open | 50 | Santa Ana, CA | Region 21, Los Angeles, California |
-| United States Postal Service | [21-CA-401737](/case/21-CA-401737) | 12/18/2026 | Open | 100 | San Diego, CA | Region 21, Los Angeles, California |
-| Teamsters Local 63 (Ralphs Distribution Center) | [21-CB-401779](/case/21-CB-401779) | 12/18/2026 | Open | 50 | Riverside, CA | Region 21, Los Angeles, California |
-| National Education Association | [05-CA-401811](/case/05-CA-401811) | 12/18/2026 | Open | 280 | Washington, DC | Region 05, Baltimore, Maryland |
-| Ralphs Distribution Center | [21-CA-401813](/case/21-CA-401813) | 12/18/2026 | Open | 350 | Riverside, CA | Region 21, Los Angeles, California |
-| Denver Processing, Inc. | [27-CA-401835](/case/27-CA-401835) | 12/18/2026 | Open | 200 | Denver, CO | Region 27, Denver, Colorado |
-| Fern Exposition Services, LLC | [15-RC-401815](/case/15-RC-401815) | 12/18/2026 | Open | 35 | New Orleans, LA | Region 15, New Orleans, Louisiana |
-| United States Postal Service | [10-CA-401751](/case/10-CA-401751) | 12/18/2026 | Open | 35 | Charlotte, NC | Region 10, Atlanta, Georgia |
+| International Association of Machinists and Aerospace(Southern States) | [10-CB-401854](/case/10-CB-401854) | 12/21/2026 | Open | 500 | Hampton, GA | Region 10, Atlanta, Georgia |
+| Wendys | [14-CA-401833](/case/14-CA-401833) | 12/21/2026 | Open | 20 | Neosho, MO | Region 14, Saint Louis, Missouri |
+| Amazon.com Services, LLC and its agent Amazon Logistics, Inc. (collectively “Amazon”) as a single or joint employer with Amazon Delivery Service Partner (“DSP”) DNA Logistics, Inc.  (“DNAL”) | [29-CA-401855](/case/29-CA-401855) | 12/21/2026 | Open | 500 | Maspeth, NY | Region 29, Brooklyn, New York |
+| 3M Ocello | [03-CA-401872](/case/03-CA-401872) | 12/21/2026 | Open | 270 | Tonawanda, NY | Region 03, Buffalo, New York |
+| Volvo Group, North America, LLC | [13-RC-401832](/case/13-RC-401832) | 12/21/2026 | Open | 4 | Joliet, IL | Region 13, Chicago, Illinois |
+| Pearlview SNF Opco LLC d/b/a Homestead | [08-RC-401890](/case/08-RC-401890) | 12/21/2026 | Open | 7 | Brunswick, OH | Region 08, Cleveland, Ohio |
+| United States Postal Service | [12-CA-401882](/case/12-CA-401882) | 12/21/2026 | Open | 31 | Guayama, PR | Region 12, Tampa, Florida |
+| JSW Steel USA Ohio, Inc. | [08-CA-401843](/case/08-CA-401843) | 12/21/2026 | Open | 200 | Mingo Junction, OH | Region 08, Cleveland, Ohio |
+| ClarkWestern Dietrich Building Systems LLC | [21-RC-401896](/case/21-RC-401896) | 12/21/2026 | Open | 100 | Riverside, CA | Region 21, Los Angeles, California |
+| Port Liberty Bayonne LLC | [22-CA-401909](/case/22-CA-401909) | 12/21/2026 | Open | 500 | Jersey City, NJ | Region 22, Newark, New Jersey |
+| United States Postal Service | [05-CA-401774](/case/05-CA-401774) | 12/21/2026 | Open | 1500 | Baltimore, MD | Region 05, Baltimore, Maryland |
+| One Touch Direct, LLC | [12-CA-401921](/case/12-CA-401921) | 12/21/2026 | Open | 100 | Tampa, FL | Region 12, Tampa, Florida |
+| General Motors | [14-CA-401786](/case/14-CA-401786) | 12/21/2026 | Open | 3500 | Wentzville, MO | Region 14, Saint Louis, Missouri |
+| Occupational Safety & Environmental Associates, Inc., d/b/a OSEA, Inc. | [03-CA-401772](/case/03-CA-401772) | 12/21/2026 | Open | 6 | Barker, NY | Region 03, Buffalo, New York |
+| Marz | [03-CA-401776](/case/03-CA-401776) | 12/21/2026 | Open | 10 | Batavia (Town), NY | Region 03, Buffalo, New York |
+| Hubbell | [14-CA-401790](/case/14-CA-401790) | 12/21/2026 | Open | 500 | Centralia, MO | Region 14, Saint Louis, Missouri |
+| Enprotech Industrial Technologies, LLC | [08-CA-401780](/case/08-CA-401780) | 12/21/2026 | Open | 894 | Cleveland, OH | Region 08, Cleveland, Ohio |
+| Nippon Sanso Matheson | [07-CA-401800](/case/07-CA-401800) | 12/21/2026 | Open | 7 | Wixom, MI | Region 07, Detroit, Michigan |
+| National Association of Letter Carriers (United States Postal Service) | [13-CB-401819](/case/13-CB-401819) | 12/21/2026 | Open | 50 | Riverdale, IL | Region 13, Chicago, Illinois |
+| National Association of Letter Carriers (United States Postal Service) | [13-CB-401818](/case/13-CB-401818) | 12/21/2026 | Open | 100 | Chicago, IL | Region 13, Chicago, Illinois |
+| Integra Healthcare Equipment, LLC | [13-CA-401796](/case/13-CA-401796) | 12/21/2026 | Open | 100 | Elmhurst, IL | Region 13, Chicago, Illinois |
+| AMZ Alabama Inc. | [10-CA-401802](/case/10-CA-401802) | 12/21/2026 | Open | 50 | Anniston, AL | Region 10, Atlanta, Georgia |
+| TD Bank NA | [04-CA-401809](/case/04-CA-401809) | 12/21/2026 | Open | 8 | King of Prussia, PA | Region 04, Philadelphia, Pennsylvania |
+| Auto Club Group - AAA | [10-CA-401788](/case/10-CA-401788) | 12/21/2026 | Open | 5 | Southern Pines, NC | Region 10, Atlanta, Georgia |
+| Old Navy, LLC | [14-CA-401828](/case/14-CA-401828) | 12/21/2026 | Open | 23 | Jefferson City, MO | Region 14, Saint Louis, Missouri |
+| Revenue Managements Solutions LLC | [14-CA-401783](/case/14-CA-401783) | 12/21/2026 | Open | 200 | Oklahoma City, OK | Region 14, Saint Louis, Missouri |
+| UNITE HERE! Local 23 (Horseshoe Indianapolis) | [25-CB-401838](/case/25-CB-401838) | 12/21/2026 | Open | 50 | Shelbyville, IN | Region 25, Indianapolis, Indiana |
+| APWU (United States Postal Service) | [14-CB-401763](/case/14-CB-401763) | 12/21/2026 | Open | 100 | Kansas City, MO | Region 14, Saint Louis, Missouri |
+| United States Postal Service | [05-CA-401760](/case/05-CA-401760) | 12/21/2026 | Open | 1500 | Baltimore, MD | Region 05, Baltimore, Maryland |
+| United States Postal Service | [05-CA-401768](/case/05-CA-401768) | 12/21/2026 | Open | 1500 | Baltimore, MD | Region 05, Baltimore, Maryland |
+| United States Postal Service | [05-CA-401851](/case/05-CA-401851) | 12/21/2026 | Open | 1500 | Baltimore, MD | Region 05, Baltimore, Maryland |
+| Compass Group USA | [10-CA-401881](/case/10-CA-401881) | 12/21/2026 | Open | 30 | Charleston, SC | Region 10, Atlanta, Georgia |
+| United States Postal Service | [05-CA-401856](/case/05-CA-401856) | 12/21/2026 | Open | 1500 | Baltimore, MD | Region 05, Baltimore, Maryland |
+| The Welcoming Movie, LLC | [31-CA-401928](/case/31-CA-401928) | 12/21/2026 | Open | 30 | Burbank, CA | Region 31, Los Angeles, California |
+| Oregon Supported Living Program | [19-CA-401930](/case/19-CA-401930) | 12/21/2026 | Open | 250 | Eugene, OR | Region 19, Seattle, Washington |
+| Dominican Hospital (Dignity Health) | [32-CA-401897](/case/32-CA-401897) | 12/21/2026 | Open | 250 | Santa Cruz, CA | Region 32, Oakland, California |
+| United States Postal Service | [05-CA-401822](/case/05-CA-401822) | 12/21/2026 | Open | 1500 | Baltimore, MD | Region 05, Baltimore, Maryland |
+| Starbucks Corporation | [15-RC-401905](/case/15-RC-401905) | 12/21/2026 | Open | 20 | Lafayette, LA | Region 15, New Orleans, Louisiana |
+| SEIU Local 503/Sublocal 902 (Oregon Supported Living Program) | [19-CB-401941](/case/19-CB-401941) | 12/21/2026 | Open | 250 | Eugene, OR | Region 19, Seattle, Washington |
+| ILA - Local 1588 | [22-CB-401934](/case/22-CB-401934) | 12/21/2026 | Open | 500 | Bayonne, NJ | Region 22, Newark, New Jersey |
+| SEIU Local 503/Sublocal 902 (Oregon Supported Living Program) | [19-CB-401940](/case/19-CB-401940) | 12/21/2026 | Open | 250 | Eugene, OR | Region 19, Seattle, Washington |
+| Oregon Supported Living Program | [19-CA-401939](/case/19-CA-401939) | 12/21/2026 | Open | 250 | Eugene, OR | Region 19, Seattle, Washington |
